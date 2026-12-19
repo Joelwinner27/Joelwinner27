@@ -1,4 +1,4 @@
-# Hi, I'm Joel 👋
+# Hi, I'm Joel 
 
 Statistics graduate from Ohio State. I build sports analytics projects, data visualizations, and the occasional side project that ends up on a TV in my living room.
 
